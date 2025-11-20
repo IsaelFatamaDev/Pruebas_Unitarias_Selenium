@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+     <meta charset="utf-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1">
+     <title>Demo Usuarios</title>
+     <style>
+          body {
+               font-family: Arial, sans-serif;
+               margin: 20px
+          }
+
+          table {
+               border-collapse: collapse;
+               width: 100%
+          }
+
+          th,
+          td {
+               border: 1px solid #ddd;
+               padding: 8px
+          }
+
+          th {
+               background: #f4f4f4
+          }
+
+          form {
+               margin-bottom: 16px
+          }
+     </style>
+</head>
+
+<body>
+     <h1>Tabla de Usuarios (Demo)</h1>
+     <form id="userForm">
+          <input id="firstName" placeholder="First name" required />
+          <input id="lastName" placeholder="Last name" required />
+          <input id="email" placeholder="Email" type="email" required />
+          <select id="role">
+               <option value="CLIENT">CLIENT</option>
+               <option value="ADMIN">ADMIN</option>
+          </select>
+          <select id="status">
+               <option value="A">A</option>
+               <option value="I">I</option>
+          </select>
+          <button type="submit">Agregar</button>
+     </form>
+
+     <table id="usersTable">
+          <thead>
+               <tr>
+                    <th>ID</th>
+                    <th>FIRST_NAME</th>
+                    <th>LAST_NAME</th>
+                    <th>EMAIL</th>
+                    <th>ROLE</th>
+                    <th>STATUS</th>
+               </tr>
+          </thead>
+          <tbody></tbody>
+     </table>
+
+     <script src="app.js"></script>
+</body>
+
+</html>
